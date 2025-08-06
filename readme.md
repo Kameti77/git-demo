@@ -14,6 +14,11 @@ git commit -m 'demoed resetting'
 git branch
 git checkout -b <new-branch-name>
 git checkout <branch-name>
+git remote add <origin> <url>
+git push origin main
+git push origin dev
+git tag -a <version> -m "first release"
+
 ```
 
 ## common workflow
@@ -29,3 +34,6 @@ Branches:
     - Merge features into here foll all teammates, and push to github
 - feature-branch
     - Do the major dev here
+
+## Contributors
+- Kameti Kumbi
